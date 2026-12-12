@@ -1,0 +1,600 @@
+fileFormatVersion: 2
+guid: 3efb49175e39bd049843d1cf8e00f527
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5757440568498364317
+    second: Golden key with purple gem_0
+  - first:
+      213: 3818069636013525481
+    second: Golden key with purple gem_1
+  - first:
+      213: 7192930856814925593
+    second: Golden key with purple gem_2
+  - first:
+      213: 3612959373144367339
+    second: Golden key with purple gem_3
+  - first:
+      213: -3398307942951724437
+    second: Golden key with purple gem_4
+  - first:
+      213: 7483120964541444708
+    second: Golden key with purple gem_5
+  - first:
+      213: -5443553291930725560
+    second: Golden key with purple gem_6
+  - first:
+      213: -7924445681838711523
+    second: Golden key with purple gem_7
+  - first:
+      213: 8241251919034446470
+    second: Golden key with purple gem_8
+  - first:
+      213: 4596182525161683012
+    second: Golden key with purple gem_9
+  - first:
+      213: 8709513767022331474
+    second: Golden key with purple gem_10
+  - first:
+      213: -2280153896287991647
+    second: Golden key with purple gem_11
+  - first:
+      213: -3048143132819855637
+    second: Golden key with purple gem_12
+  - first:
+      213: 3472381394023023103
+    second: Golden key with purple gem_13
+  - first:
+      213: 5306504952452542081
+    second: Golden key with purple gem_14
+  - first:
+      213: 3300970167136835829
+    second: Golden key with purple gem_15
+  - first:
+      213: 4296566881216748319
+    second: Golden key with purple gem_16
+  - first:
+      213: 6703456025843176536
+    second: Golden key with purple gem_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Golden key with purple gem_0
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 15
+        width: 1159
+        height: 1208
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3606b33ae467910b0800000000000000
+      internalID: -5757440568498364317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden key with purple gem_1
+      rect:
+        serializedVersion: 2
+        x: 1020
+        y: 1197
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e98a4eda128cf430800000000000000
+      internalID: 3818069636013525481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden key with purple gem_2
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 1181
+        width: 19
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9175666218c62d360800000000000000
+      internalID: 7192930856814925593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden key with purple gem_3
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 1179
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be02038586fc32230800000000000000
+      internalID: 3612959373144367339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden key with purple gem_4
+      rect:
+        serializedVersion: 2
+        x: 1141
+        y: 1058
+        width: 36
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6a59fe4ee8c6d0d0800000000000000
+      internalID: -3398307942951724437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden key with purple gem_5
+      rect:
+        serializedVersion: 2
+        x: 1153
+        y: 989
+        width: 70
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46275c6bed269d760800000000000000
+      internalID: 7483120964541444708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden key with purple gem_6
+      rect:
+        serializedVersion: 2
+        x: 1186
+        y: 979
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8439f864f1d9474b0800000000000000
+      internalID: -5443553291930725560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden key with purple gem_7
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 929
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1d102c43a6b60290800000000000000
+      internalID: -7924445681838711523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden key with purple gem_8
+      rect:
+        serializedVersion: 2
+        x: 1194
+        y: 916
+        width: 39
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 682fd82d4fece5270800000000000000
+      internalID: 8241251919034446470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden key with purple gem_9
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 852
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 448be1fa7abe8cf30800000000000000
+      internalID: 4596182525161683012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden key with purple gem_10
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 765
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2568db940a86ed870800000000000000
+      internalID: 8709513767022331474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden key with purple gem_11
+      rect:
+        serializedVersion: 2
+        x: 1204
+        y: 706
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a80882bc144b50e0800000000000000
+      internalID: -2280153896287991647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden key with purple gem_12
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 679
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be6e9bf68f1d2b5d0800000000000000
+      internalID: -3048143132819855637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden key with purple gem_13
+      rect:
+        serializedVersion: 2
+        x: 1182
+        y: 632
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff10b6bfa70603030800000000000000
+      internalID: 3472381394023023103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden key with purple gem_14
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 585
+        width: 20
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18ee8c1a32e74a940800000000000000
+      internalID: 5306504952452542081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden key with purple gem_15
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 560
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f85a52b0e66fcd20800000000000000
+      internalID: 3300970167136835829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden key with purple gem_16
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 546
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1bd1a470d870ab30800000000000000
+      internalID: 4296566881216748319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden key with purple gem_17
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 68
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85495d33db5770d50800000000000000
+      internalID: 6703456025843176536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Golden key with purple gem_0: -5757440568498364317
+      Golden key with purple gem_1: 3818069636013525481
+      Golden key with purple gem_10: 8709513767022331474
+      Golden key with purple gem_11: -2280153896287991647
+      Golden key with purple gem_12: -3048143132819855637
+      Golden key with purple gem_13: 3472381394023023103
+      Golden key with purple gem_14: 5306504952452542081
+      Golden key with purple gem_15: 3300970167136835829
+      Golden key with purple gem_16: 4296566881216748319
+      Golden key with purple gem_17: 6703456025843176536
+      Golden key with purple gem_2: 7192930856814925593
+      Golden key with purple gem_3: 3612959373144367339
+      Golden key with purple gem_4: -3398307942951724437
+      Golden key with purple gem_5: 7483120964541444708
+      Golden key with purple gem_6: -5443553291930725560
+      Golden key with purple gem_7: -7924445681838711523
+      Golden key with purple gem_8: 8241251919034446470
+      Golden key with purple gem_9: 4596182525161683012
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

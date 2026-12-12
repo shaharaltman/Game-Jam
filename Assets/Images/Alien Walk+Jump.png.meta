@@ -1,0 +1,703 @@
+fileFormatVersion: 2
+guid: 84aefffe4ee4c444489d9ce82596aa33
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8479798632965589330
+    second: Lime monster jump sprite sheet_0
+  - first:
+      213: 3036045124217518175
+    second: Lime monster jump sprite sheet_1
+  - first:
+      213: 1021919504162536760
+    second: Lime monster jump sprite sheet_2
+  - first:
+      213: -4334056376846792219
+    second: Lime monster jump sprite sheet_3
+  - first:
+      213: 6472945058073585162
+    second: Lime monster jump sprite sheet_4
+  - first:
+      213: -8202673186868643796
+    second: Lime monster jump sprite sheet_5
+  - first:
+      213: -6853753610268823728
+    second: Lime monster jump sprite sheet_6
+  - first:
+      213: 8842908973320945462
+    second: Lime monster jump sprite sheet_7
+  - first:
+      213: 920591473851162412
+    second: Lime monster jump sprite sheet_8
+  - first:
+      213: -1881364789989740227
+    second: Lime monster jump sprite sheet_9
+  - first:
+      213: 720604367126602748
+    second: Lime monster jump sprite sheet_10
+  - first:
+      213: -668460406586115554
+    second: Lime monster jump sprite sheet_11
+  - first:
+      213: -6107646310794284144
+    second: Lime monster jump sprite sheet_12
+  - first:
+      213: 2115222394806418873
+    second: Lime monster jump sprite sheet_13
+  - first:
+      213: -6951724168943596409
+    second: Lime monster jump sprite sheet_14
+  - first:
+      213: -5321055681727043150
+    second: Lime monster jump sprite sheet_15
+  - first:
+      213: 4520708731460831042
+    second: Lime monster jump sprite sheet_16
+  - first:
+      213: 2427123816895030845
+    second: Lime monster jump sprite sheet_17
+  - first:
+      213: 6774967039349871206
+    second: Lime monster jump sprite sheet_18
+  - first:
+      213: 7056242819877297231
+    second: Lime monster jump sprite sheet_19
+  - first:
+      213: -875188865218898223
+    second: Lime monster jump sprite sheet_20
+  - first:
+      213: 7097605474104458000
+    second: Lime monster jump sprite sheet_21
+  - first:
+      213: 40272640847023486
+    second: Lime monster jump sprite sheet_22
+  - first:
+      213: 3573831127049950417
+    second: Lime monster jump sprite sheet_23
+  - first:
+      213: 1039367737303101097
+    second: Lime monster jump sprite sheet_24
+  - first:
+      213: 1482168456132954127
+    second: Lime monster jump sprite sheet_25
+  - first:
+      213: 4068981559067571108
+    second: Lime monster jump sprite sheet_26
+  - first:
+      213: 7294685273205374192
+    second: Lime monster jump sprite sheet_27
+  - first:
+      213: 7581347786905329331
+    second: Lime monster jump sprite sheet_28
+  - first:
+      213: 4363855878777062860
+    second: Lime monster jump sprite sheet_29
+  - first:
+      213: -8168993815703983304
+    second: Lime monster jump sprite sheet_30
+  - first:
+      213: -4586411949839171796
+    second: Lime monster jump sprite sheet_31
+  - first:
+      213: 470376197989730008
+    second: Lime monster jump sprite sheet_32
+  - first:
+      213: 7529045081074412806
+    second: Lime monster jump sprite sheet_33
+  - first:
+      213: -3153576181909028327
+    second: Lime monster jump sprite sheet_34
+  - first:
+      213: 293165484827228070
+    second: Lime monster jump sprite sheet_35
+  - first:
+      213: -467400886461242034
+    second: Lime monster jump sprite sheet_36
+  - first:
+      213: -1878829752320000889
+    second: Lime monster jump sprite sheet_37
+  - first:
+      213: 4207288180987850140
+    second: Lime monster jump sprite sheet_38
+  - first:
+      213: 4133712324155916630
+    second: Lime monster jump sprite sheet_39
+  - first:
+      213: -3799188246915264763
+    second: Lime monster jump sprite sheet_40
+  - first:
+      213: 8762992958005759483
+    second: Lime monster jump sprite sheet_41
+  - first:
+      213: 2630475377235154259
+    second: Lime monster jump sprite sheet_42
+  - first:
+      213: -3889518354061877937
+    second: Lime monster jump sprite sheet_43
+  - first:
+      213: 4800253856522779629
+    second: Lime monster jump sprite sheet_44
+  - first:
+      213: 6899301124129136152
+    second: Lime monster jump sprite sheet_45
+  - first:
+      213: 8421786774821212539
+    second: Lime monster jump sprite sheet_46
+  - first:
+      213: -4841536097838711446
+    second: Lime monster jump sprite sheet_47
+  - first:
+      213: -8234418864762740271
+    second: Lime monster jump sprite sheet_48
+  - first:
+      213: 61631441408190118
+    second: Lime monster jump sprite sheet_49
+  - first:
+      213: 7934307899433104159
+    second: Lime monster jump sprite sheet_50
+  - first:
+      213: 1998308651624723046
+    second: Lime monster jump sprite sheet_51
+  - first:
+      213: -3570179872431682953
+    second: Lime monster jump sprite sheet_52
+  - first:
+      213: -8686639541322968939
+    second: Lime monster jump sprite sheet_53
+  - first:
+      213: -7284339314910313205
+    second: Lime monster jump sprite sheet_54
+  - first:
+      213: -2285423177772770007
+    second: Lime monster jump sprite sheet_55
+  - first:
+      213: -7892576623827773769
+    second: Lime monster jump sprite sheet_56
+  - first:
+      213: -6150895790452532119
+    second: Lime monster jump sprite sheet_57
+  - first:
+      213: 2972801638340257977
+    second: Lime monster jump sprite sheet_58
+  - first:
+      213: 1524947640878168668
+    second: Lime monster jump sprite sheet_59
+  - first:
+      213: 4023999466877210082
+    second: Lime monster jump sprite sheet_60
+  - first:
+      213: -1918727523888012712
+    second: Lime monster jump sprite sheet_61
+  - first:
+      213: -1511783393175325499
+    second: Lime monster jump sprite sheet_62
+  - first:
+      213: -5994224841216673851
+    second: Lime monster jump sprite sheet_63
+  - first:
+      213: -5329121758524496986
+    second: Lime monster jump sprite sheet_64
+  - first:
+      213: -2946764516303379817
+    second: Lime monster jump sprite sheet_65
+  - first:
+      213: -7536737270316847034
+    second: Lime monster jump sprite sheet_66
+  - first:
+      213: -607180515479113900
+    second: Lime monster jump sprite sheet_67
+  - first:
+      213: 9218938825058336303
+    second: Lime monster jump sprite sheet_68
+  - first:
+      213: 8633339632943530897
+    second: Lime monster jump sprite sheet_69
+  - first:
+      213: 8531061194167363736
+    second: Lime monster jump sprite sheet_70
+  - first:
+      213: 3632224356172458984
+    second: Lime monster jump sprite sheet_71
+  - first:
+      213: -395478265011165180
+    second: Lime monster jump sprite sheet_72
+  - first:
+      213: -2021483923138102470
+    second: Lime monster jump sprite sheet_73
+  - first:
+      213: -493773417037935643
+    second: Lime monster jump sprite sheet_74
+  - first:
+      213: 8821237067728961496
+    second: Lime monster jump sprite sheet_75
+  - first:
+      213: 499558293784632486
+    second: Lime monster jump sprite sheet_76
+  - first:
+      213: -5859499154285315744
+    second: Lime monster jump sprite sheet_77
+  - first:
+      213: 8405663751469855261
+    second: Lime monster jump sprite sheet_78
+  - first:
+      213: 8380762867237376527
+    second: Lime monster jump sprite sheet_79
+  - first:
+      213: -9029272437529047630
+    second: Lime monster jump sprite sheet_80
+  - first:
+      213: 5906561811322735793
+    second: Lime monster jump sprite sheet_81
+  - first:
+      213: -8305821757025240541
+    second: Lime monster jump sprite sheet_82
+  - first:
+      213: 3503252367608656048
+    second: Lime monster jump sprite sheet_83
+  - first:
+      213: 642978994883300918
+    second: Lime monster jump sprite sheet_84
+  - first:
+      213: -8455813978535822142
+    second: Lime monster jump sprite sheet_85
+  - first:
+      213: -7547179657840123633
+    second: Lime monster jump sprite sheet_86
+  - first:
+      213: -5129344697075904858
+    second: Lime monster jump sprite sheet_87
+  - first:
+      213: 749177053706983205
+    second: Lime monster jump sprite sheet_88
+  - first:
+      213: -3936450654731119951
+    second: Lime monster jump sprite sheet_89
+  - first:
+      213: 9167769651716903063
+    second: Lime monster jump sprite sheet_90
+  - first:
+      213: 556946044449815276
+    second: Lime monster jump sprite sheet_91
+  - first:
+      213: 9120103311304254235
+    second: Lime monster jump sprite sheet_92
+  - first:
+      213: 8396402143484652982
+    second: Lime monster jump sprite sheet_93
+  - first:
+      213: 7879494385838834985
+    second: Lime monster jump sprite sheet_94
+  - first:
+      213: -4452933442781074034
+    second: Lime monster jump sprite sheet_95
+  - first:
+      213: 2269498796830216693
+    second: Lime monster jump sprite sheet_96
+  - first:
+      213: 3333835498987476752
+    second: Lime monster jump sprite sheet_97
+  - first:
+      213: -5172859724993167860
+    second: Lime monster jump sprite sheet_98
+  - first:
+      213: -5813909320342630789
+    second: Lime monster jump sprite sheet_99
+  - first:
+      213: -613317410731680743
+    second: Lime monster jump sprite sheet_100
+  - first:
+      213: -4869272064679917175
+    second: Lime monster jump sprite sheet_101
+  - first:
+      213: 7833006748806168399
+    second: Lime monster jump sprite sheet_102
+  - first:
+      213: 8817733688575515073
+    second: Lime monster jump sprite sheet_103
+  - first:
+      213: -6579971787624087462
+    second: Lime monster jump sprite sheet_104
+  - first:
+      213: 7433887196445060290
+    second: Lime monster jump sprite sheet_105
+  - first:
+      213: -2457033005937335035
+    second: Lime monster jump sprite sheet_106
+  - first:
+      213: 1706037251028013914
+    second: Lime monster jump sprite sheet_107
+  - first:
+      213: 4406228675293508064
+    second: Lime monster jump sprite sheet_108
+  - first:
+      213: -5724830091294763482
+    second: Lime monster jump sprite sheet_109
+  - first:
+      213: 4366723636536617945
+    second: Lime monster jump sprite sheet_110
+  - first:
+      213: -5848081873562074243
+    second: Lime monster jump sprite sheet_111
+  - first:
+      213: 6086270841866498800
+    second: Lime monster jump sprite sheet_112
+  - first:
+      213: -6780253338570771216
+    second: Lime monster jump sprite sheet_113
+  - first:
+      213: 9196109733520745880
+    second: Lime monster jump sprite sheet_114
+  - first:
+      213: -7128973950882374238
+    second: Lime monster jump sprite sheet_115
+  - first:
+      213: -9076364371752117077
+    second: Lime monster jump sprite sheet_116
+  - first:
+      213: 6049014899259200789
+    second: Lime monster jump sprite sheet_117
+  - first:
+      213: 1715710993579686362
+    second: Lime monster jump sprite sheet_118
+  - first:
+      213: -7043557675812795403
+    second: Lime monster jump sprite sheet_119
+  - first:
+      213: -3865485497657096358
+    second: Lime monster jump sprite sheet_120
+  - first:
+      213: -1108681587296599352
+    second: Lime monster jump sprite sheet_121
+  - first:
+      213: -3496138164002831394
+    second: Lime monster jump sprite sheet_122
+  - first:
+      213: -5865823920904366395
+    second: Lime monster jump sprite sheet_123
+  - first:
+      213: 5556053218021225066
+    second: Lime monster jump sprite sheet_124
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 30
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Alien Walk+Jump_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 836
+        width: 418
+        height: 418
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f4016c19cec596478fe712aee907a21
+      internalID: 1431586772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alien Walk+Jump_1
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 836
+        width: 418
+        height: 418
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d404bec43f328df44919c508e361a768
+      internalID: -948017744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alien Walk+Jump_2
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 836
+        width: 418
+        height: 418
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 20c5af8cf2d34954695d87b25ea4e49b
+      internalID: -1331192546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alien Walk+Jump_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 418
+        width: 418
+        height: 418
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50761fea34832aa499eeb462c74c2488
+      internalID: 794218971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alien Walk+Jump_4
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 418
+        width: 418
+        height: 418
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ea961102f2644d41bd9b6785387d072
+      internalID: -141189105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alien Walk+Jump_5
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 418
+        width: 418
+        height: 418
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cde2ae10a56390a4c8942fb8836e7747
+      internalID: 237254898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alien Walk+Jump_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 418
+        height: 418
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c33e979c0f75ac74c9f50c48dc940891
+      internalID: 2057576413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alien Walk+Jump_7
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 0
+        width: 418
+        height: 418
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee50efcfdcc911a4888a9b20c22991c7
+      internalID: 1975362183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alien Walk+Jump_8
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 0
+        width: 418
+        height: 418
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 67a33e60e24d93048a0fa58e05bce96f
+      internalID: -741050488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: cf04d3fb4e4d7fd449ee3ea591b68b6f
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":3.0,"y":3.0},"gridSpriteSize":{"x":418.0,"y":418.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Alien Walk+Jump_0: 1431586772
+      Alien Walk+Jump_1: -948017744
+      Alien Walk+Jump_2: -1331192546
+      Alien Walk+Jump_3: 794218971
+      Alien Walk+Jump_4: -141189105
+      Alien Walk+Jump_5: 237254898
+      Alien Walk+Jump_6: 2057576413
+      Alien Walk+Jump_7: 1975362183
+      Alien Walk+Jump_8: -741050488
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

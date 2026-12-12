@@ -1,0 +1,1263 @@
+fileFormatVersion: 2
+guid: f87dad032f16629489aa2c1a53f33758
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6791691946188809913
+    second: Retro sci-fi lab foundation floor_0
+  - first:
+      213: -8020156387419899350
+    second: Retro sci-fi lab foundation floor_1
+  - first:
+      213: -2281417049602378606
+    second: Retro sci-fi lab foundation floor_2
+  - first:
+      213: 5608143533037714123
+    second: Retro sci-fi lab foundation floor_3
+  - first:
+      213: -2583135190871414887
+    second: Retro sci-fi lab foundation floor_4
+  - first:
+      213: 5107205198351120870
+    second: Retro sci-fi lab foundation floor_5
+  - first:
+      213: -6927462869166446041
+    second: Retro sci-fi lab foundation floor_6
+  - first:
+      213: -4805256165333112618
+    second: Retro sci-fi lab foundation floor_7
+  - first:
+      213: 4955418354664422141
+    second: Retro sci-fi lab foundation floor_8
+  - first:
+      213: 5263855904247760076
+    second: Retro sci-fi lab foundation floor_9
+  - first:
+      213: -8648502207367508960
+    second: Retro sci-fi lab foundation floor_10
+  - first:
+      213: -9160264913793863888
+    second: Retro sci-fi lab foundation floor_11
+  - first:
+      213: 2250718888953778116
+    second: Retro sci-fi lab foundation floor_12
+  - first:
+      213: -3668540651999144740
+    second: Retro sci-fi lab foundation floor_13
+  - first:
+      213: -7304536173090003703
+    second: Retro sci-fi lab foundation floor_14
+  - first:
+      213: -2356265753251253696
+    second: Retro sci-fi lab foundation floor_15
+  - first:
+      213: -5970343650478898901
+    second: Retro sci-fi lab foundation floor_16
+  - first:
+      213: 6903203831446752905
+    second: Retro sci-fi lab foundation floor_17
+  - first:
+      213: 7305852462098894595
+    second: Retro sci-fi lab foundation floor_18
+  - first:
+      213: -3840295015866314566
+    second: Retro sci-fi lab foundation floor_19
+  - first:
+      213: -932810563259920377
+    second: Retro sci-fi lab foundation floor_20
+  - first:
+      213: 7916415470898769880
+    second: Retro sci-fi lab foundation floor_21
+  - first:
+      213: -8104994945002485773
+    second: Retro sci-fi lab foundation floor_22
+  - first:
+      213: -5704995948923819182
+    second: Retro sci-fi lab foundation floor_23
+  - first:
+      213: -3987678363887547200
+    second: Retro sci-fi lab foundation floor_24
+  - first:
+      213: -494522706693291720
+    second: Retro sci-fi lab foundation floor_25
+  - first:
+      213: -2656281924451752440
+    second: Retro sci-fi lab foundation floor_26
+  - first:
+      213: -3751780402640211640
+    second: Retro sci-fi lab foundation floor_27
+  - first:
+      213: -6239710154833292180
+    second: Retro sci-fi lab foundation floor_28
+  - first:
+      213: 8057662207071128952
+    second: Retro sci-fi lab foundation floor_29
+  - first:
+      213: 3039238634332646178
+    second: Retro sci-fi lab foundation floor_30
+  - first:
+      213: 104064764503163623
+    second: Retro sci-fi lab foundation floor_31
+  - first:
+      213: 4051935817151501398
+    second: Retro sci-fi lab foundation floor_32
+  - first:
+      213: -7517991274697035426
+    second: Retro sci-fi lab foundation floor_33
+  - first:
+      213: 212041895260739626
+    second: Retro sci-fi lab foundation floor_34
+  - first:
+      213: -8339515609768870804
+    second: Retro sci-fi lab foundation floor_35
+  - first:
+      213: -7415559702453023045
+    second: Retro sci-fi lab foundation floor_36
+  - first:
+      213: 108313955774482389
+    second: Retro sci-fi lab foundation floor_37
+  - first:
+      213: 4592781274040928204
+    second: Retro sci-fi lab foundation floor_38
+  - first:
+      213: 8157804499689873099
+    second: Retro sci-fi lab foundation floor_39
+  - first:
+      213: -5889516356590270335
+    second: Retro sci-fi lab foundation floor_40
+  - first:
+      213: 372776081748394956
+    second: Retro sci-fi lab foundation floor_41
+  - first:
+      213: 8255440570951089640
+    second: Retro sci-fi lab foundation floor_42
+  - first:
+      213: -7420033583675720961
+    second: Retro sci-fi lab foundation floor_43
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Retro sci-fi lab foundation floor_0
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 23
+        width: 2122
+        height: 621
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b6277457dfe04e50800000000000000
+      internalID: 6791691946188809913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro sci-fi lab foundation floor_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 602
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2ab1cc124ea2b090800000000000000
+      internalID: -8020156387419899350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro sci-fi lab foundation floor_2
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 485
+        width: 102
+        height: 171
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2943ee5e747c650e0800000000000000
+      internalID: -2281417049602378606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro sci-fi lab foundation floor_3
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 586
+        width: 42
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcafd1084d024dd40800000000000000
+      internalID: 5608143533037714123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro sci-fi lab foundation floor_4
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 484
+        width: 40
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9976c4dda3cd62cd0800000000000000
+      internalID: -2583135190871414887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro sci-fi lab foundation floor_5
+      rect:
+        serializedVersion: 2
+        x: 1351
+        y: 486
+        width: 82
+        height: 184
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e93fba911070e640800000000000000
+      internalID: 5107205198351120870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro sci-fi lab foundation floor_6
+      rect:
+        serializedVersion: 2
+        x: 1544
+        y: 604
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72a20a84935bcdf90800000000000000
+      internalID: -6927462869166446041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro sci-fi lab foundation floor_7
+      rect:
+        serializedVersion: 2
+        x: 1599
+        y: 587
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d8609a1afc405db0800000000000000
+      internalID: -4805256165333112618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro sci-fi lab foundation floor_8
+      rect:
+        serializedVersion: 2
+        x: 1971
+        y: 597
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfa39371dbe25c440800000000000000
+      internalID: 4955418354664422141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro sci-fi lab foundation floor_9
+      rect:
+        serializedVersion: 2
+        x: 1979
+        y: 596
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc4c7894e09fc0940800000000000000
+      internalID: 5263855904247760076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro sci-fi lab foundation floor_10
+      rect:
+        serializedVersion: 2
+        x: 2075
+        y: 579
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02c8daa60195af780800000000000000
+      internalID: -8648502207367508960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro sci-fi lab foundation floor_11
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 562
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03fa7d4189330e080800000000000000
+      internalID: -9160264913793863888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro sci-fi lab foundation floor_12
+      rect:
+        serializedVersion: 2
+        x: 1856
+        y: 548
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cf0a5997e82c3f10800000000000000
+      internalID: 2250718888953778116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro sci-fi lab foundation floor_13
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 490
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd4d289b6b9b61dc0800000000000000
+      internalID: -3668540651999144740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro sci-fi lab foundation floor_14
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 490
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 905aaf93d0311aa90800000000000000
+      internalID: -7304536173090003703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro sci-fi lab foundation floor_15
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 489
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0427a0d08ccdc4fd0800000000000000
+      internalID: -2356265753251253696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro sci-fi lab foundation floor_16
+      rect:
+        serializedVersion: 2
+        x: 893
+        y: 485
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2142360514152da0800000000000000
+      internalID: -5970343650478898901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro sci-fi lab foundation floor_17
+      rect:
+        serializedVersion: 2
+        x: 1413
+        y: 482
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98ecf795f4b1dcf50800000000000000
+      internalID: 6903203831446752905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro sci-fi lab foundation floor_18
+      rect:
+        serializedVersion: 2
+        x: 1422
+        y: 490
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30f41d03b1a936560800000000000000
+      internalID: 7305852462098894595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro sci-fi lab foundation floor_19
+      rect:
+        serializedVersion: 2
+        x: 1446
+        y: 478
+        width: 27
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab0d592a70884bac0800000000000000
+      internalID: -3840295015866314566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro sci-fi lab foundation floor_20
+      rect:
+        serializedVersion: 2
+        x: 1552
+        y: 492
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70019262cbdfd03f0800000000000000
+      internalID: -932810563259920377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro sci-fi lab foundation floor_21
+      rect:
+        serializedVersion: 2
+        x: 1729
+        y: 498
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dfe3558de1ccdd60800000000000000
+      internalID: 7916415470898769880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro sci-fi lab foundation floor_22
+      rect:
+        serializedVersion: 2
+        x: 1030
+        y: 474
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f74ac42a06458f80800000000000000
+      internalID: -8104994945002485773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro sci-fi lab foundation floor_23
+      rect:
+        serializedVersion: 2
+        x: 1292
+        y: 480
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25b6a5b2968c3d0b0800000000000000
+      internalID: -5704995948923819182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro sci-fi lab foundation floor_24
+      rect:
+        serializedVersion: 2
+        x: 1567
+        y: 474
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ccc8f9d7abe8a8c0800000000000000
+      internalID: -3987678363887547200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro sci-fi lab foundation floor_25
+      rect:
+        serializedVersion: 2
+        x: 1802
+        y: 471
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8318e26e73a1329f0800000000000000
+      internalID: -494522706693291720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro sci-fi lab foundation floor_26
+      rect:
+        serializedVersion: 2
+        x: 1826
+        y: 481
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80623cdc9adf22bd0800000000000000
+      internalID: -2656281924451752440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro sci-fi lab foundation floor_27
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 168
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 841bb510a9ffeebc0800000000000000
+      internalID: -3751780402640211640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro sci-fi lab foundation floor_28
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 160
+        width: 59
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6493cf6ca81869a0800000000000000
+      internalID: -6239710154833292180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro sci-fi lab foundation floor_29
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 158
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87d8094061192df60800000000000000
+      internalID: 8057662207071128952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro sci-fi lab foundation floor_30
+      rect:
+        serializedVersion: 2
+        x: 941
+        y: 160
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22b6a037f6b8d2a20800000000000000
+      internalID: 3039238634332646178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro sci-fi lab foundation floor_31
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 162
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e288d91a56b17100800000000000000
+      internalID: 104064764503163623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro sci-fi lab foundation floor_32
+      rect:
+        serializedVersion: 2
+        x: 1020
+        y: 162
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6545ff9582e5b3830800000000000000
+      internalID: 4051935817151501398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro sci-fi lab foundation floor_33
+      rect:
+        serializedVersion: 2
+        x: 1072
+        y: 156
+        width: 26
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e51723784cabaa790800000000000000
+      internalID: -7517991274697035426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro sci-fi lab foundation floor_34
+      rect:
+        serializedVersion: 2
+        x: 1126
+        y: 150
+        width: 9
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a285484faf251f200800000000000000
+      internalID: 212041895260739626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro sci-fi lab foundation floor_35
+      rect:
+        serializedVersion: 2
+        x: 1615
+        y: 166
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6cb6e0dcb6144c80800000000000000
+      internalID: -8339515609768870804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro sci-fi lab foundation floor_36
+      rect:
+        serializedVersion: 2
+        x: 1727
+        y: 158
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbe069c6db3a61990800000000000000
+      internalID: -7415559702453023045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro sci-fi lab foundation floor_37
+      rect:
+        serializedVersion: 2
+        x: 1760
+        y: 160
+        width: 27
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d7c72a08fec08100800000000000000
+      internalID: 108313955774482389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro sci-fi lab foundation floor_38
+      rect:
+        serializedVersion: 2
+        x: 1794
+        y: 162
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc786423c36dcbf30800000000000000
+      internalID: 4592781274040928204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro sci-fi lab foundation floor_39
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 144
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bce191778f7563170800000000000000
+      internalID: 8157804499689873099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro sci-fi lab foundation floor_40
+      rect:
+        serializedVersion: 2
+        x: 931
+        y: 152
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1888592e31c344ea0800000000000000
+      internalID: -5889516356590270335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro sci-fi lab foundation floor_41
+      rect:
+        serializedVersion: 2
+        x: 1703
+        y: 152
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc3006d0fdd5c2500800000000000000
+      internalID: 372776081748394956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro sci-fi lab foundation floor_42
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 55
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ed33e7c577319270800000000000000
+      internalID: 8255440570951089640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro sci-fi lab foundation floor_43
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 49
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffa3a87c4ceb60990800000000000000
+      internalID: -7420033583675720961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Retro sci-fi lab foundation floor_0: 6791691946188809913
+      Retro sci-fi lab foundation floor_1: -8020156387419899350
+      Retro sci-fi lab foundation floor_10: -8648502207367508960
+      Retro sci-fi lab foundation floor_11: -9160264913793863888
+      Retro sci-fi lab foundation floor_12: 2250718888953778116
+      Retro sci-fi lab foundation floor_13: -3668540651999144740
+      Retro sci-fi lab foundation floor_14: -7304536173090003703
+      Retro sci-fi lab foundation floor_15: -2356265753251253696
+      Retro sci-fi lab foundation floor_16: -5970343650478898901
+      Retro sci-fi lab foundation floor_17: 6903203831446752905
+      Retro sci-fi lab foundation floor_18: 7305852462098894595
+      Retro sci-fi lab foundation floor_19: -3840295015866314566
+      Retro sci-fi lab foundation floor_2: -2281417049602378606
+      Retro sci-fi lab foundation floor_20: -932810563259920377
+      Retro sci-fi lab foundation floor_21: 7916415470898769880
+      Retro sci-fi lab foundation floor_22: -8104994945002485773
+      Retro sci-fi lab foundation floor_23: -5704995948923819182
+      Retro sci-fi lab foundation floor_24: -3987678363887547200
+      Retro sci-fi lab foundation floor_25: -494522706693291720
+      Retro sci-fi lab foundation floor_26: -2656281924451752440
+      Retro sci-fi lab foundation floor_27: -3751780402640211640
+      Retro sci-fi lab foundation floor_28: -6239710154833292180
+      Retro sci-fi lab foundation floor_29: 8057662207071128952
+      Retro sci-fi lab foundation floor_3: 5608143533037714123
+      Retro sci-fi lab foundation floor_30: 3039238634332646178
+      Retro sci-fi lab foundation floor_31: 104064764503163623
+      Retro sci-fi lab foundation floor_32: 4051935817151501398
+      Retro sci-fi lab foundation floor_33: -7517991274697035426
+      Retro sci-fi lab foundation floor_34: 212041895260739626
+      Retro sci-fi lab foundation floor_35: -8339515609768870804
+      Retro sci-fi lab foundation floor_36: -7415559702453023045
+      Retro sci-fi lab foundation floor_37: 108313955774482389
+      Retro sci-fi lab foundation floor_38: 4592781274040928204
+      Retro sci-fi lab foundation floor_39: 8157804499689873099
+      Retro sci-fi lab foundation floor_4: -2583135190871414887
+      Retro sci-fi lab foundation floor_40: -5889516356590270335
+      Retro sci-fi lab foundation floor_41: 372776081748394956
+      Retro sci-fi lab foundation floor_42: 8255440570951089640
+      Retro sci-fi lab foundation floor_43: -7420033583675720961
+      Retro sci-fi lab foundation floor_5: 5107205198351120870
+      Retro sci-fi lab foundation floor_6: -6927462869166446041
+      Retro sci-fi lab foundation floor_7: -4805256165333112618
+      Retro sci-fi lab foundation floor_8: 4955418354664422141
+      Retro sci-fi lab foundation floor_9: 5263855904247760076
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

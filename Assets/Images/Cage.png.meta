@@ -1,0 +1,795 @@
+fileFormatVersion: 2
+guid: aa455ebfa11eba04cbfec12a71b66087
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4368604417563491463
+    second: Shattered Capsule with Teal Rear Wall_0
+  - first:
+      213: 1716840095335701227
+    second: Shattered Capsule with Teal Rear Wall_1
+  - first:
+      213: 534041542221651392
+    second: Shattered Capsule with Teal Rear Wall_2
+  - first:
+      213: 66678043583648625
+    second: Shattered Capsule with Teal Rear Wall_3
+  - first:
+      213: -3981332483217724452
+    second: Shattered Capsule with Teal Rear Wall_4
+  - first:
+      213: 2643448589492096850
+    second: Shattered Capsule with Teal Rear Wall_5
+  - first:
+      213: 2654953715974434524
+    second: Shattered Capsule with Teal Rear Wall_6
+  - first:
+      213: 3280908576891060011
+    second: Shattered Capsule with Teal Rear Wall_7
+  - first:
+      213: 2834323367036112966
+    second: Shattered Capsule with Teal Rear Wall_8
+  - first:
+      213: -5843386574688725343
+    second: Shattered Capsule with Teal Rear Wall_9
+  - first:
+      213: 4309488229037501595
+    second: Shattered Capsule with Teal Rear Wall_10
+  - first:
+      213: -4788260323191893856
+    second: Shattered Capsule with Teal Rear Wall_11
+  - first:
+      213: -2174985129092760179
+    second: Shattered Capsule with Teal Rear Wall_12
+  - first:
+      213: -783582567706732352
+    second: Shattered Capsule with Teal Rear Wall_13
+  - first:
+      213: 408476480016269796
+    second: Shattered Capsule with Teal Rear Wall_14
+  - first:
+      213: 2269400347955951151
+    second: Shattered Capsule with Teal Rear Wall_15
+  - first:
+      213: 2230538378531631676
+    second: Shattered Capsule with Teal Rear Wall_16
+  - first:
+      213: -360995140889552147
+    second: Shattered Capsule with Teal Rear Wall_17
+  - first:
+      213: 6114126741688614313
+    second: Shattered Capsule with Teal Rear Wall_18
+  - first:
+      213: -2574141148664081548
+    second: Shattered Capsule with Teal Rear Wall_19
+  - first:
+      213: -5195879412124479713
+    second: Shattered Capsule with Teal Rear Wall_20
+  - first:
+      213: -1549231694944974812
+    second: Shattered Capsule with Teal Rear Wall_21
+  - first:
+      213: -1793826550920582194
+    second: Shattered Capsule with Teal Rear Wall_22
+  - first:
+      213: -863857615175286026
+    second: Shattered Capsule with Teal Rear Wall_23
+  - first:
+      213: -9074974403940073531
+    second: Shattered Capsule with Teal Rear Wall_24
+  - first:
+      213: -4741611558350434500
+    second: Shattered Capsule with Teal Rear Wall_25
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Shattered Capsule with Teal Rear Wall_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1241
+        height: 1191
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78cf219629660ac30800000000000000
+      internalID: 4368604417563491463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shattered Capsule with Teal Rear Wall_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1041
+        width: 33
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bead1a278f073d710800000000000000
+      internalID: 1716840095335701227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shattered Capsule with Teal Rear Wall_2
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 1060
+        width: 27
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cd5c6304fb496700800000000000000
+      internalID: 534041542221651392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shattered Capsule with Teal Rear Wall_3
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 1008
+        width: 33
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1731f1ec353ece000800000000000000
+      internalID: 66678043583648625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shattered Capsule with Teal Rear Wall_4
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 1034
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdb651553377fb8c0800000000000000
+      internalID: -3981332483217724452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shattered Capsule with Teal Rear Wall_5
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 949
+        width: 41
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25f0fae8c7a6fa420800000000000000
+      internalID: 2643448589492096850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shattered Capsule with Teal Rear Wall_6
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 949
+        width: 59
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cde62cf865a48d420800000000000000
+      internalID: 2654953715974434524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shattered Capsule with Teal Rear Wall_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 676
+        width: 63
+        height: 216
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2fbf1ab7f0288d20800000000000000
+      internalID: 3280908576891060011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shattered Capsule with Teal Rear Wall_8
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 811
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 640d6ced51a855720800000000000000
+      internalID: 2834323367036112966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shattered Capsule with Teal Rear Wall_9
+      rect:
+        serializedVersion: 2
+        x: 1196
+        y: 795
+        width: 45
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a65462bede18eea0800000000000000
+      internalID: -5843386574688725343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shattered Capsule with Teal Rear Wall_10
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 771
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9ce18f26b06ecb30800000000000000
+      internalID: 4309488229037501595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shattered Capsule with Teal Rear Wall_11
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 730
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a0dc08fa9eac8db0800000000000000
+      internalID: -4788260323191893856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shattered Capsule with Teal Rear Wall_12
+      rect:
+        serializedVersion: 2
+        x: 1178
+        y: 658
+        width: 53
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8d3ba47c86e0d1e0800000000000000
+      internalID: -2174985129092760179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shattered Capsule with Teal Rear Wall_13
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 397
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c8d6a76ec72025f0800000000000000
+      internalID: -783582567706732352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shattered Capsule with Teal Rear Wall_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 272
+        width: 11
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e1c872c1333ba500800000000000000
+      internalID: 408476480016269796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shattered Capsule with Teal Rear Wall_15
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 304
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f26ff09b7978e7f10800000000000000
+      internalID: 2269400347955951151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shattered Capsule with Teal Rear Wall_16
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 241
+        width: 21
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c32f04e56d674fe10800000000000000
+      internalID: 2230538378531631676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shattered Capsule with Teal Rear Wall_17
+      rect:
+        serializedVersion: 2
+        x: 1212
+        y: 226
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dead2adf4dc7dfaf0800000000000000
+      internalID: -360995140889552147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shattered Capsule with Teal Rear Wall_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 193
+        width: 5
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9adf016a0edb9d450800000000000000
+      internalID: 6114126741688614313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shattered Capsule with Teal Rear Wall_19
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 149
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47359208340d64cd0800000000000000
+      internalID: -2574141148664081548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shattered Capsule with Teal Rear Wall_20
+      rect:
+        serializedVersion: 2
+        x: 1206
+        y: 111
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1f0e80243784e7b0800000000000000
+      internalID: -5195879412124479713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shattered Capsule with Teal Rear Wall_21
+      rect:
+        serializedVersion: 2
+        x: 1238
+        y: 46
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 428470c4bf5008ae0800000000000000
+      internalID: -1549231694944974812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shattered Capsule with Teal Rear Wall_22
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 17
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecbe6bb814c0b17e0800000000000000
+      internalID: -1793826550920582194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shattered Capsule with Teal Rear Wall_23
+      rect:
+        serializedVersion: 2
+        x: 908
+        y: 23
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f206fe6316f204f0800000000000000
+      internalID: -863857615175286026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shattered Capsule with Teal Rear Wall_24
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 14
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cfb3636cd63f0280800000000000000
+      internalID: -9074974403940073531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shattered Capsule with Teal Rear Wall_25
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 6
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3fc2a9e869623eb0800000000000000
+      internalID: -4741611558350434500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Shattered Capsule with Teal Rear Wall_0: 4368604417563491463
+      Shattered Capsule with Teal Rear Wall_1: 1716840095335701227
+      Shattered Capsule with Teal Rear Wall_10: 4309488229037501595
+      Shattered Capsule with Teal Rear Wall_11: -4788260323191893856
+      Shattered Capsule with Teal Rear Wall_12: -2174985129092760179
+      Shattered Capsule with Teal Rear Wall_13: -783582567706732352
+      Shattered Capsule with Teal Rear Wall_14: 408476480016269796
+      Shattered Capsule with Teal Rear Wall_15: 2269400347955951151
+      Shattered Capsule with Teal Rear Wall_16: 2230538378531631676
+      Shattered Capsule with Teal Rear Wall_17: -360995140889552147
+      Shattered Capsule with Teal Rear Wall_18: 6114126741688614313
+      Shattered Capsule with Teal Rear Wall_19: -2574141148664081548
+      Shattered Capsule with Teal Rear Wall_2: 534041542221651392
+      Shattered Capsule with Teal Rear Wall_20: -5195879412124479713
+      Shattered Capsule with Teal Rear Wall_21: -1549231694944974812
+      Shattered Capsule with Teal Rear Wall_22: -1793826550920582194
+      Shattered Capsule with Teal Rear Wall_23: -863857615175286026
+      Shattered Capsule with Teal Rear Wall_24: -9074974403940073531
+      Shattered Capsule with Teal Rear Wall_25: -4741611558350434500
+      Shattered Capsule with Teal Rear Wall_3: 66678043583648625
+      Shattered Capsule with Teal Rear Wall_4: -3981332483217724452
+      Shattered Capsule with Teal Rear Wall_5: 2643448589492096850
+      Shattered Capsule with Teal Rear Wall_6: 2654953715974434524
+      Shattered Capsule with Teal Rear Wall_7: 3280908576891060011
+      Shattered Capsule with Teal Rear Wall_8: 2834323367036112966
+      Shattered Capsule with Teal Rear Wall_9: -5843386574688725343
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

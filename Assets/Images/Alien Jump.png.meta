@@ -1,0 +1,776 @@
+fileFormatVersion: 2
+guid: 00807d9f3c7fc844cac16f7a93f0026e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3572648695528460746
+    second: Front-facing goblin jump sprite sheet_0
+  - first:
+      213: 6738295936517592011
+    second: Front-facing goblin jump sprite sheet_1
+  - first:
+      213: 2931239690457528557
+    second: Front-facing goblin jump sprite sheet_2
+  - first:
+      213: 7920137576270983279
+    second: Front-facing goblin jump sprite sheet_3
+  - first:
+      213: -3350852210656755449
+    second: Front-facing goblin jump sprite sheet_4
+  - first:
+      213: 2583167752826998784
+    second: Front-facing goblin jump sprite sheet_5
+  - first:
+      213: -2401540985314915871
+    second: Front-facing goblin jump sprite sheet_6
+  - first:
+      213: 5070379746110409276
+    second: Front-facing goblin jump sprite sheet_7
+  - first:
+      213: 4197475853950696924
+    second: Front-facing goblin jump sprite sheet_8
+  - first:
+      213: -294041489844870182
+    second: Front-facing goblin jump sprite sheet_9
+  - first:
+      213: 5129585070099069099
+    second: Front-facing goblin jump sprite sheet_10
+  - first:
+      213: -890225941975617840
+    second: Front-facing goblin jump sprite sheet_11
+  - first:
+      213: -7004919213375177256
+    second: Front-facing goblin jump sprite sheet_12
+  - first:
+      213: -2080301093674693265
+    second: Front-facing goblin jump sprite sheet_13
+  - first:
+      213: 1758848255806569646
+    second: Front-facing goblin jump sprite sheet_14
+  - first:
+      213: -8763130692599810737
+    second: Front-facing goblin jump sprite sheet_15
+  - first:
+      213: 3955459915633340008
+    second: Front-facing goblin jump sprite sheet_16
+  - first:
+      213: -4239326407918482683
+    second: Front-facing goblin jump sprite sheet_17
+  - first:
+      213: -5975048121551120710
+    second: Front-facing goblin jump sprite sheet_18
+  - first:
+      213: -2692533144702527904
+    second: Front-facing goblin jump sprite sheet_19
+  - first:
+      213: 8838985055023448054
+    second: Front-facing goblin jump sprite sheet_20
+  - first:
+      213: 4466502490406246733
+    second: Front-facing goblin jump sprite sheet_21
+  - first:
+      213: -550854763301745702
+    second: Front-facing goblin jump sprite sheet_22
+  - first:
+      213: -4826689468244793390
+    second: Front-facing goblin jump sprite sheet_23
+  - first:
+      213: -6815629248438905680
+    second: Front-facing goblin jump sprite sheet_24
+  - first:
+      213: 5967246438953969414
+    second: Front-facing goblin jump sprite sheet_25
+  - first:
+      213: -5440922349444068172
+    second: Front-facing goblin jump sprite sheet_26
+  - first:
+      213: 7219316437745284651
+    second: Front-facing goblin jump sprite sheet_27
+  - first:
+      213: -4062486735586498073
+    second: Front-facing goblin jump sprite sheet_28
+  - first:
+      213: 1455723456331974131
+    second: Front-facing goblin jump sprite sheet_29
+  - first:
+      213: -2623569134908644896
+    second: Front-facing goblin jump sprite sheet_30
+  - first:
+      213: -7013731758281847061
+    second: Front-facing goblin jump sprite sheet_31
+  - first:
+      213: -6366728480072888635
+    second: Front-facing goblin jump sprite sheet_32
+  - first:
+      213: -3305117537255024809
+    second: Front-facing goblin jump sprite sheet_33
+  - first:
+      213: -2856567142755729838
+    second: Front-facing goblin jump sprite sheet_34
+  - first:
+      213: -1625368269545829451
+    second: Front-facing goblin jump sprite sheet_35
+  - first:
+      213: 6473433709793805116
+    second: Front-facing goblin jump sprite sheet_36
+  - first:
+      213: 3688349902184204850
+    second: Front-facing goblin jump sprite sheet_37
+  - first:
+      213: 4775701558081274880
+    second: Front-facing goblin jump sprite sheet_38
+  - first:
+      213: -8686375547631375545
+    second: Front-facing goblin jump sprite sheet_39
+  - first:
+      213: 5740687455161335925
+    second: Front-facing goblin jump sprite sheet_40
+  - first:
+      213: 8011830159226354678
+    second: Front-facing goblin jump sprite sheet_41
+  - first:
+      213: -8034921870095111518
+    second: Front-facing goblin jump sprite sheet_42
+  - first:
+      213: 5054293735548248585
+    second: Front-facing goblin jump sprite sheet_43
+  - first:
+      213: -1600187268514850588
+    second: Front-facing goblin jump sprite sheet_44
+  - first:
+      213: 7450940682437583265
+    second: Front-facing goblin jump sprite sheet_45
+  - first:
+      213: -6970301135033104094
+    second: Front-facing goblin jump sprite sheet_46
+  - first:
+      213: -9208875261610415084
+    second: Front-facing goblin jump sprite sheet_47
+  - first:
+      213: 5699754490393258308
+    second: Front-facing goblin jump sprite sheet_48
+  - first:
+      213: 3531878759477273257
+    second: Front-facing goblin jump sprite sheet_49
+  - first:
+      213: 3579529356099719077
+    second: Front-facing goblin jump sprite sheet_50
+  - first:
+      213: -8566221244814429571
+    second: Front-facing goblin jump sprite sheet_51
+  - first:
+      213: 5330902803063302011
+    second: Front-facing goblin jump sprite sheet_52
+  - first:
+      213: -3512845216649387000
+    second: Front-facing goblin jump sprite sheet_53
+  - first:
+      213: -9117239071946530543
+    second: Front-facing goblin jump sprite sheet_54
+  - first:
+      213: 2169503779595995178
+    second: Front-facing goblin jump sprite sheet_55
+  - first:
+      213: -3069874378918180782
+    second: Front-facing goblin jump sprite sheet_56
+  - first:
+      213: -6019723900473617381
+    second: Front-facing goblin jump sprite sheet_57
+  - first:
+      213: 7236615581210811041
+    second: Front-facing goblin jump sprite sheet_58
+  - first:
+      213: -1825322105237789781
+    second: Front-facing goblin jump sprite sheet_59
+  - first:
+      213: -250200054452938082
+    second: Front-facing goblin jump sprite sheet_60
+  - first:
+      213: 2685539329790600715
+    second: Front-facing goblin jump sprite sheet_61
+  - first:
+      213: -8423629466956477887
+    second: Front-facing goblin jump sprite sheet_62
+  - first:
+      213: -6078595651393038210
+    second: Front-facing goblin jump sprite sheet_63
+  - first:
+      213: -1184956402016416365
+    second: Front-facing goblin jump sprite sheet_64
+  - first:
+      213: 2186852102846391894
+    second: Front-facing goblin jump sprite sheet_65
+  - first:
+      213: -3035086146781382736
+    second: Front-facing goblin jump sprite sheet_66
+  - first:
+      213: 3020921849443970013
+    second: Front-facing goblin jump sprite sheet_67
+  - first:
+      213: -3749311721428974517
+    second: Front-facing goblin jump sprite sheet_68
+  - first:
+      213: 125976363962943495
+    second: Front-facing goblin jump sprite sheet_69
+  - first:
+      213: -6438412591244141375
+    second: Front-facing goblin jump sprite sheet_70
+  - first:
+      213: -6935390945967591719
+    second: Front-facing goblin jump sprite sheet_71
+  - first:
+      213: -4101623603012476507
+    second: Front-facing goblin jump sprite sheet_72
+  - first:
+      213: -5859760735114225054
+    second: Front-facing goblin jump sprite sheet_73
+  - first:
+      213: 5384568515633496850
+    second: Front-facing goblin jump sprite sheet_74
+  - first:
+      213: -611320208053943550
+    second: Front-facing goblin jump sprite sheet_75
+  - first:
+      213: 7430337033445086109
+    second: Front-facing goblin jump sprite sheet_76
+  - first:
+      213: 1477965302975245260
+    second: Front-facing goblin jump sprite sheet_77
+  - first:
+      213: 2167638459235370821
+    second: Front-facing goblin jump sprite sheet_78
+  - first:
+      213: -2042961593294953981
+    second: Front-facing goblin jump sprite sheet_79
+  - first:
+      213: 4074357163097583620
+    second: Front-facing goblin jump sprite sheet_80
+  - first:
+      213: 3942031914719151814
+    second: Front-facing goblin jump sprite sheet_81
+  - first:
+      213: -6007703106291940615
+    second: Front-facing goblin jump sprite sheet_82
+  - first:
+      213: -4734357091228397101
+    second: Front-facing goblin jump sprite sheet_83
+  - first:
+      213: -971702789293378755
+    second: Front-facing goblin jump sprite sheet_84
+  - first:
+      213: -4451968925029129371
+    second: Front-facing goblin jump sprite sheet_85
+  - first:
+      213: -5662228548031888010
+    second: Front-facing goblin jump sprite sheet_86
+  - first:
+      213: 8909708999448516380
+    second: Front-facing goblin jump sprite sheet_87
+  - first:
+      213: -1544441730884282238
+    second: Front-facing goblin jump sprite sheet_88
+  - first:
+      213: -7199685267239847932
+    second: Front-facing goblin jump sprite sheet_89
+  - first:
+      213: -5918373305214047068
+    second: Front-facing goblin jump sprite sheet_90
+  - first:
+      213: 3093484446074199376
+    second: Front-facing goblin jump sprite sheet_91
+  - first:
+      213: 1260095601718630826
+    second: Front-facing goblin jump sprite sheet_92
+  - first:
+      213: 6419248615047659536
+    second: Front-facing goblin jump sprite sheet_93
+  - first:
+      213: 5531634002328990185
+    second: Front-facing goblin jump sprite sheet_94
+  - first:
+      213: -2818309410095412257
+    second: Front-facing goblin jump sprite sheet_95
+  - first:
+      213: -4367941469964491520
+    second: Front-facing goblin jump sprite sheet_96
+  - first:
+      213: 7007283953819415214
+    second: Front-facing goblin jump sprite sheet_97
+  - first:
+      213: 6127960341712002267
+    second: Front-facing goblin jump sprite sheet_98
+  - first:
+      213: -4791318025169870376
+    second: Front-facing goblin jump sprite sheet_99
+  - first:
+      213: 4238164107248391959
+    second: Front-facing goblin jump sprite sheet_100
+  - first:
+      213: 5727681648891084632
+    second: Front-facing goblin jump sprite sheet_101
+  - first:
+      213: 4710180416473682510
+    second: Front-facing goblin jump sprite sheet_102
+  - first:
+      213: 2245491318130986084
+    second: Front-facing goblin jump sprite sheet_103
+  - first:
+      213: -7427132687184717448
+    second: Front-facing goblin jump sprite sheet_104
+  - first:
+      213: 6417235456946569598
+    second: Front-facing goblin jump sprite sheet_105
+  - first:
+      213: -1204093458363511136
+    second: Front-facing goblin jump sprite sheet_106
+  - first:
+      213: 4726174780248227360
+    second: Front-facing goblin jump sprite sheet_107
+  - first:
+      213: 7694554814611780967
+    second: Front-facing goblin jump sprite sheet_108
+  - first:
+      213: 2060384567883331157
+    second: Front-facing goblin jump sprite sheet_109
+  - first:
+      213: 2181270956087292607
+    second: Front-facing goblin jump sprite sheet_110
+  - first:
+      213: -6798698259180588372
+    second: Front-facing goblin jump sprite sheet_111
+  - first:
+      213: 8791302957343123224
+    second: Front-facing goblin jump sprite sheet_112
+  - first:
+      213: -1984144330100550658
+    second: Front-facing goblin jump sprite sheet_113
+  - first:
+      213: 8435911307799948665
+    second: Front-facing goblin jump sprite sheet_114
+  - first:
+      213: 1230078527211822001
+    second: Front-facing goblin jump sprite sheet_115
+  - first:
+      213: 1644199565274136784
+    second: Front-facing goblin jump sprite sheet_116
+  - first:
+      213: -5398571072133529260
+    second: Front-facing goblin jump sprite sheet_117
+  - first:
+      213: -8023196995211623157
+    second: Front-facing goblin jump sprite sheet_118
+  - first:
+      213: 4319686526549376982
+    second: Front-facing goblin jump sprite sheet_119
+  - first:
+      213: -8875095607641258006
+    second: Front-facing goblin jump sprite sheet_120
+  - first:
+      213: -1028595963851294584
+    second: Front-facing goblin jump sprite sheet_121
+  - first:
+      213: -1268952793222935502
+    second: Front-facing goblin jump sprite sheet_122
+  - first:
+      213: 4186805708210736939
+    second: Front-facing goblin jump sprite sheet_123
+  - first:
+      213: -3248929205262315224
+    second: Front-facing goblin jump sprite sheet_124
+  - first:
+      213: 1588473321739315487
+    second: Front-facing goblin jump sprite sheet_125
+  - first:
+      213: 4191388319082701537
+    second: Front-facing goblin jump sprite sheet_126
+  - first:
+      213: 558281645056027597
+    second: Front-facing goblin jump sprite sheet_127
+  - first:
+      213: 3317429765327528632
+    second: Front-facing goblin jump sprite sheet_128
+  - first:
+      213: 9068179123565253847
+    second: Front-facing goblin jump sprite sheet_129
+  - first:
+      213: -6997205145559795914
+    second: Front-facing goblin jump sprite sheet_130
+  - first:
+      213: 3938500851953638084
+    second: Front-facing goblin jump sprite sheet_131
+  - first:
+      213: 181416002152681844
+    second: Front-facing goblin jump sprite sheet_132
+  - first:
+      213: -7563714266528543629
+    second: Front-facing goblin jump sprite sheet_133
+  - first:
+      213: 8186963804124451030
+    second: Front-facing goblin jump sprite sheet_134
+  - first:
+      213: -3857775057590414727
+    second: Front-facing goblin jump sprite sheet_135
+  - first:
+      213: 8235434847032033463
+    second: Front-facing goblin jump sprite sheet_136
+  - first:
+      213: -5483818211380775364
+    second: Front-facing goblin jump sprite sheet_137
+  - first:
+      213: -621130536984848813
+    second: Front-facing goblin jump sprite sheet_138
+  - first:
+      213: 1066197768198607963
+    second: Front-facing goblin jump sprite sheet_139
+  - first:
+      213: -6625201517073323746
+    second: Front-facing goblin jump sprite sheet_140
+  - first:
+      213: 4097143665879857477
+    second: Front-facing goblin jump sprite sheet_141
+  - first:
+      213: -845691399666992096
+    second: Front-facing goblin jump sprite sheet_142
+  - first:
+      213: -8587379870599702463
+    second: Front-facing goblin jump sprite sheet_143
+  - first:
+      213: 7207082544080370626
+    second: Front-facing goblin jump sprite sheet_144
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 30
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Alien Jump_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 836
+        width: 418
+        height: 418
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 56688efec3a230b4fa3c1b533692b80c
+      internalID: -1280027971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alien Jump_1
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 836
+        width: 418
+        height: 418
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce1bb193e0bbc474f85f7a5775e2ffb1
+      internalID: -1492700970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alien Jump_2
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 836
+        width: 418
+        height: 418
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b72b11d59538900409e8fb9e48831e56
+      internalID: 1560920482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alien Jump_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 418
+        width: 418
+        height: 418
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 03771f71fee94804b818c752988004ff
+      internalID: 2003177905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alien Jump_4
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 418
+        width: 418
+        height: 418
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8068410b4caa3e479a4894d8898efb7
+      internalID: 1954391041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alien Jump_5
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 418
+        width: 418
+        height: 418
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23f5e178be7604f48b8a63a121db2d68
+      internalID: -1218956733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alien Jump_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 418
+        height: 418
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6add10a9d07ab08409d064216bab29eb
+      internalID: 2063993885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alien Jump_7
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 0
+        width: 418
+        height: 418
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2d558c5d60cc7842934ca9dfbd23852
+      internalID: 219369698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alien Jump_8
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 0
+        width: 418
+        height: 418
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e1d88a784ffaae4fa0d352cd276e0c6
+      internalID: 1947021644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: be157ca474215c54193c59b25e8ff63f
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":3.0,"y":3.0},"gridSpriteSize":{"x":418.0,"y":418.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Alien Jump_0: -1280027971
+      Alien Jump_1: -1492700970
+      Alien Jump_2: 1560920482
+      Alien Jump_3: 2003177905
+      Alien Jump_4: 1954391041
+      Alien Jump_5: -1218956733
+      Alien Jump_6: 2063993885
+      Alien Jump_7: 219369698
+      Alien Jump_8: 1947021644
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

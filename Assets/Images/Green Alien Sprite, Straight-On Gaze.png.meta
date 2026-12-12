@@ -1,0 +1,899 @@
+fileFormatVersion: 2
+guid: ba9d48d3d84ec3a429117cd6ba5716ae
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2923516122593779011
+    second: Green Alien Sprite, Straight-On Gaze_0
+  - first:
+      213: 5216421243754688944
+    second: Green Alien Sprite, Straight-On Gaze_1
+  - first:
+      213: -7907187070966667875
+    second: Green Alien Sprite, Straight-On Gaze_2
+  - first:
+      213: -8938870221207500766
+    second: Green Alien Sprite, Straight-On Gaze_3
+  - first:
+      213: 7502007985904579304
+    second: Green Alien Sprite, Straight-On Gaze_4
+  - first:
+      213: 8325155669530090941
+    second: Green Alien Sprite, Straight-On Gaze_5
+  - first:
+      213: 2318929312186755365
+    second: Green Alien Sprite, Straight-On Gaze_6
+  - first:
+      213: -8120644832828687500
+    second: Green Alien Sprite, Straight-On Gaze_7
+  - first:
+      213: -7545277656420342108
+    second: Green Alien Sprite, Straight-On Gaze_8
+  - first:
+      213: -2860266727997549231
+    second: Green Alien Sprite, Straight-On Gaze_9
+  - first:
+      213: -3967527573418582667
+    second: Green Alien Sprite, Straight-On Gaze_10
+  - first:
+      213: -7211012290695062304
+    second: Green Alien Sprite, Straight-On Gaze_11
+  - first:
+      213: 6183730697686378680
+    second: Green Alien Sprite, Straight-On Gaze_12
+  - first:
+      213: 6809349167661509500
+    second: Green Alien Sprite, Straight-On Gaze_13
+  - first:
+      213: -5273084128187084404
+    second: Green Alien Sprite, Straight-On Gaze_14
+  - first:
+      213: -8460520084158333733
+    second: Green Alien Sprite, Straight-On Gaze_15
+  - first:
+      213: 9137851086296754872
+    second: Green Alien Sprite, Straight-On Gaze_16
+  - first:
+      213: -5815503489566663745
+    second: Green Alien Sprite, Straight-On Gaze_17
+  - first:
+      213: 5767088436696911635
+    second: Green Alien Sprite, Straight-On Gaze_18
+  - first:
+      213: 6291311146995647008
+    second: Green Alien Sprite, Straight-On Gaze_19
+  - first:
+      213: 3741933069406346369
+    second: Green Alien Sprite, Straight-On Gaze_20
+  - first:
+      213: -678915173290287036
+    second: Green Alien Sprite, Straight-On Gaze_21
+  - first:
+      213: 7321966535284120910
+    second: Green Alien Sprite, Straight-On Gaze_22
+  - first:
+      213: -3554937645119530066
+    second: Green Alien Sprite, Straight-On Gaze_23
+  - first:
+      213: -1546809331151298530
+    second: Green Alien Sprite, Straight-On Gaze_24
+  - first:
+      213: -3203430937618237850
+    second: Green Alien Sprite, Straight-On Gaze_25
+  - first:
+      213: 955960501748870626
+    second: Green Alien Sprite, Straight-On Gaze_26
+  - first:
+      213: 2689979136292707319
+    second: Green Alien Sprite, Straight-On Gaze_27
+  - first:
+      213: -3019567950041020528
+    second: Green Alien Sprite, Straight-On Gaze_28
+  - first:
+      213: -8684837410254701783
+    second: Green Alien Sprite, Straight-On Gaze_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Green Alien Sprite, Straight-On Gaze_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 811
+        width: 238
+        height: 409
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34d545e8c6a629820800000000000000
+      internalID: 2923516122593779011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Alien Sprite, Straight-On Gaze_1
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 25
+        width: 1113
+        height: 1263
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b1bcc0cb73746840800000000000000
+      internalID: 5216421243754688944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Alien Sprite, Straight-On Gaze_2
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 1217
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d956876c047044290800000000000000
+      internalID: -7907187070966667875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Alien Sprite, Straight-On Gaze_3
+      rect:
+        serializedVersion: 2
+        x: 891
+        y: 1190
+        width: 15
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2280c9bd4e0c2f380800000000000000
+      internalID: -8938870221207500766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Alien Sprite, Straight-On Gaze_4
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 1201
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e27cfd048c7c1860800000000000000
+      internalID: 7502007985904579304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Alien Sprite, Straight-On Gaze_5
+      rect:
+        serializedVersion: 2
+        x: 913
+        y: 1169
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbd9b2e09f4e88370800000000000000
+      internalID: 8325155669530090941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Alien Sprite, Straight-On Gaze_6
+      rect:
+        serializedVersion: 2
+        x: 978
+        y: 1140
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 529e1285ced7e2020800000000000000
+      internalID: 2318929312186755365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Alien Sprite, Straight-On Gaze_7
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 1143
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47b7220bc8cad4f80800000000000000
+      internalID: -8120644832828687500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Alien Sprite, Straight-On Gaze_8
+      rect:
+        serializedVersion: 2
+        x: 986
+        y: 1062
+        width: 40
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a6af55b2f9c94790800000000000000
+      internalID: -7545277656420342108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Alien Sprite, Straight-On Gaze_9
+      rect:
+        serializedVersion: 2
+        x: 1002
+        y: 1127
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15556d2b09a4e48d0800000000000000
+      internalID: -2860266727997549231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Alien Sprite, Straight-On Gaze_10
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 1087
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57d51dd51b280f8c0800000000000000
+      internalID: -3967527573418582667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Alien Sprite, Straight-On Gaze_11
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 1039
+        width: 40
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ec1526f6865deb90800000000000000
+      internalID: -7211012290695062304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Alien Sprite, Straight-On Gaze_12
+      rect:
+        serializedVersion: 2
+        x: 907
+        y: 881
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b866468e4601d550800000000000000
+      internalID: 6183730697686378680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Alien Sprite, Straight-On Gaze_13
+      rect:
+        serializedVersion: 2
+        x: 911
+        y: 775
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7be0129dfaaf7e50800000000000000
+      internalID: 6809349167661509500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Alien Sprite, Straight-On Gaze_14
+      rect:
+        serializedVersion: 2
+        x: 996
+        y: 770
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8198a46ced32d6b0800000000000000
+      internalID: -5273084128187084404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Alien Sprite, Straight-On Gaze_15
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 585
+        width: 198
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdc3fa82fc1369a80800000000000000
+      internalID: -8460520084158333733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Alien Sprite, Straight-On Gaze_16
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 700
+        width: 49
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8baa229062b20de70800000000000000
+      internalID: 9137851086296754872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Alien Sprite, Straight-On Gaze_17
+      rect:
+        serializedVersion: 2
+        x: 883
+        y: 677
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbb955a536e2b4fa0800000000000000
+      internalID: -5815503489566663745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Alien Sprite, Straight-On Gaze_18
+      rect:
+        serializedVersion: 2
+        x: 899
+        y: 620
+        width: 56
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31f0599b060d80050800000000000000
+      internalID: 5767088436696911635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Alien Sprite, Straight-On Gaze_19
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 582
+        width: 21
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0228128c72a3f4750800000000000000
+      internalID: 6291311146995647008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Alien Sprite, Straight-On Gaze_20
+      rect:
+        serializedVersion: 2
+        x: 954
+        y: 605
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18c904f0d440ee330800000000000000
+      internalID: 3741933069406346369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Alien Sprite, Straight-On Gaze_21
+      rect:
+        serializedVersion: 2
+        x: 962
+        y: 581
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 440e8673f320496f0800000000000000
+      internalID: -678915173290287036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Alien Sprite, Straight-On Gaze_22
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 545
+        width: 35
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4d58e835c9dc9560800000000000000
+      internalID: 7321966535284120910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Alien Sprite, Straight-On Gaze_23
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 535
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eab9cffeb035aaec0800000000000000
+      internalID: -3554937645119530066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Alien Sprite, Straight-On Gaze_24
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 533
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e10a771db11a88ae0800000000000000
+      internalID: -1546809331151298530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Alien Sprite, Straight-On Gaze_25
+      rect:
+        serializedVersion: 2
+        x: 962
+        y: 457
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 666b4c4e8802b83d0800000000000000
+      internalID: -3203430937618237850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Alien Sprite, Straight-On Gaze_26
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 457
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2edab0ee201444d00800000000000000
+      internalID: 955960501748870626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Alien Sprite, Straight-On Gaze_27
+      rect:
+        serializedVersion: 2
+        x: 1092
+        y: 387
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fb50f7b5c9b45520800000000000000
+      internalID: 2689979136292707319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Alien Sprite, Straight-On Gaze_28
+      rect:
+        serializedVersion: 2
+        x: 913
+        y: 340
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09786a2a2f65816d0800000000000000
+      internalID: -3019567950041020528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Alien Sprite, Straight-On Gaze_29
+      rect:
+        serializedVersion: 2
+        x: 915
+        y: 337
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92bbebdb362497780800000000000000
+      internalID: -8684837410254701783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Green Alien Sprite, Straight-On Gaze_0: 2923516122593779011
+      Green Alien Sprite, Straight-On Gaze_1: 5216421243754688944
+      Green Alien Sprite, Straight-On Gaze_10: -3967527573418582667
+      Green Alien Sprite, Straight-On Gaze_11: -7211012290695062304
+      Green Alien Sprite, Straight-On Gaze_12: 6183730697686378680
+      Green Alien Sprite, Straight-On Gaze_13: 6809349167661509500
+      Green Alien Sprite, Straight-On Gaze_14: -5273084128187084404
+      Green Alien Sprite, Straight-On Gaze_15: -8460520084158333733
+      Green Alien Sprite, Straight-On Gaze_16: 9137851086296754872
+      Green Alien Sprite, Straight-On Gaze_17: -5815503489566663745
+      Green Alien Sprite, Straight-On Gaze_18: 5767088436696911635
+      Green Alien Sprite, Straight-On Gaze_19: 6291311146995647008
+      Green Alien Sprite, Straight-On Gaze_2: -7907187070966667875
+      Green Alien Sprite, Straight-On Gaze_20: 3741933069406346369
+      Green Alien Sprite, Straight-On Gaze_21: -678915173290287036
+      Green Alien Sprite, Straight-On Gaze_22: 7321966535284120910
+      Green Alien Sprite, Straight-On Gaze_23: -3554937645119530066
+      Green Alien Sprite, Straight-On Gaze_24: -1546809331151298530
+      Green Alien Sprite, Straight-On Gaze_25: -3203430937618237850
+      Green Alien Sprite, Straight-On Gaze_26: 955960501748870626
+      Green Alien Sprite, Straight-On Gaze_27: 2689979136292707319
+      Green Alien Sprite, Straight-On Gaze_28: -3019567950041020528
+      Green Alien Sprite, Straight-On Gaze_29: -8684837410254701783
+      Green Alien Sprite, Straight-On Gaze_3: -8938870221207500766
+      Green Alien Sprite, Straight-On Gaze_4: 7502007985904579304
+      Green Alien Sprite, Straight-On Gaze_5: 8325155669530090941
+      Green Alien Sprite, Straight-On Gaze_6: 2318929312186755365
+      Green Alien Sprite, Straight-On Gaze_7: -8120644832828687500
+      Green Alien Sprite, Straight-On Gaze_8: -7545277656420342108
+      Green Alien Sprite, Straight-On Gaze_9: -2860266727997549231
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

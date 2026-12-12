@@ -1,0 +1,536 @@
+fileFormatVersion: 2
+guid: c02e6332974bd87469dab4e576c3b3ab
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1474106151714616361
+    second: Nine-frame alien walking sprite sheet_0
+  - first:
+      213: -8758792918208370128
+    second: Nine-frame alien walking sprite sheet_1
+  - first:
+      213: -1218201891114356756
+    second: Nine-frame alien walking sprite sheet_2
+  - first:
+      213: -5758092934770919383
+    second: Nine-frame alien walking sprite sheet_3
+  - first:
+      213: 3176294072888691260
+    second: Nine-frame alien walking sprite sheet_4
+  - first:
+      213: -3584018762999919468
+    second: Nine-frame alien walking sprite sheet_5
+  - first:
+      213: -6976025971682784793
+    second: Nine-frame alien walking sprite sheet_6
+  - first:
+      213: 8017632915997432281
+    second: Nine-frame alien walking sprite sheet_7
+  - first:
+      213: 7949494596042347889
+    second: Nine-frame alien walking sprite sheet_8
+  - first:
+      213: 3701138936863682739
+    second: Nine-frame alien walking sprite sheet_9
+  - first:
+      213: 709189137246713580
+    second: Nine-frame alien walking sprite sheet_10
+  - first:
+      213: 3205345985113862157
+    second: Nine-frame alien walking sprite sheet_11
+  - first:
+      213: -8007807840298997355
+    second: Nine-frame alien walking sprite sheet_12
+  - first:
+      213: 8234780953829899035
+    second: Nine-frame alien walking sprite sheet_13
+  - first:
+      213: -156408936948723778
+    second: Nine-frame alien walking sprite sheet_14
+  - first:
+      213: -8612950151198859889
+    second: Nine-frame alien walking sprite sheet_15
+  - first:
+      213: -2732503910528302988
+    second: Nine-frame alien walking sprite sheet_16
+  - first:
+      213: 185225783429564001
+    second: Nine-frame alien walking sprite sheet_17
+  - first:
+      213: 7436515057174389625
+    second: Nine-frame alien walking sprite sheet_18
+  - first:
+      213: -926342792091337082
+    second: Nine-frame alien walking sprite sheet_19
+  - first:
+      213: 7436155297967064206
+    second: Nine-frame alien walking sprite sheet_20
+  - first:
+      213: 6216754815818930584
+    second: Nine-frame alien walking sprite sheet_21
+  - first:
+      213: 5851002547367097107
+    second: Nine-frame alien walking sprite sheet_22
+  - first:
+      213: 3945492375668231843
+    second: Nine-frame alien walking sprite sheet_23
+  - first:
+      213: -5378600887894482709
+    second: Nine-frame alien walking sprite sheet_24
+  - first:
+      213: 5219335030965044537
+    second: Nine-frame alien walking sprite sheet_25
+  - first:
+      213: -8841866180465491637
+    second: Nine-frame alien walking sprite sheet_26
+  - first:
+      213: -6924050671969674777
+    second: Nine-frame alien walking sprite sheet_27
+  - first:
+      213: 5487830267339149942
+    second: Nine-frame alien walking sprite sheet_28
+  - first:
+      213: 8846845552889963891
+    second: Nine-frame alien walking sprite sheet_29
+  - first:
+      213: -7928591647949433112
+    second: Nine-frame alien walking sprite sheet_30
+  - first:
+      213: -5289850221208004684
+    second: Nine-frame alien walking sprite sheet_31
+  - first:
+      213: 2739428197140048738
+    second: Nine-frame alien walking sprite sheet_32
+  - first:
+      213: -4006554617830026361
+    second: Nine-frame alien walking sprite sheet_33
+  - first:
+      213: 3913751180706265192
+    second: Nine-frame alien walking sprite sheet_34
+  - first:
+      213: -6174532525097103888
+    second: Nine-frame alien walking sprite sheet_35
+  - first:
+      213: 8867780811697313811
+    second: Nine-frame alien walking sprite sheet_36
+  - first:
+      213: -7453473727200254598
+    second: Nine-frame alien walking sprite sheet_37
+  - first:
+      213: -5004833340794361382
+    second: Nine-frame alien walking sprite sheet_38
+  - first:
+      213: -7940984046741834893
+    second: Nine-frame alien walking sprite sheet_39
+  - first:
+      213: 302489666667985569
+    second: Nine-frame alien walking sprite sheet_40
+  - first:
+      213: 4381283284856344074
+    second: Nine-frame alien walking sprite sheet_41
+  - first:
+      213: -2665520513425977065
+    second: Nine-frame alien walking sprite sheet_42
+  - first:
+      213: 7107598417772177670
+    second: Nine-frame alien walking sprite sheet_43
+  - first:
+      213: 6026029129545875183
+    second: Nine-frame alien walking sprite sheet_44
+  - first:
+      213: -7767089866855865199
+    second: Nine-frame alien walking sprite sheet_45
+  - first:
+      213: 3039919339393442511
+    second: Nine-frame alien walking sprite sheet_46
+  - first:
+      213: 4125733895367619478
+    second: Nine-frame alien walking sprite sheet_47
+  - first:
+      213: -2040902403401520261
+    second: Nine-frame alien walking sprite sheet_48
+  - first:
+      213: 5132374777211822022
+    second: Nine-frame alien walking sprite sheet_49
+  - first:
+      213: 7794784549200674217
+    second: Nine-frame alien walking sprite sheet_50
+  - first:
+      213: 7286870360052952902
+    second: Nine-frame alien walking sprite sheet_51
+  - first:
+      213: -3456455730467487286
+    second: Nine-frame alien walking sprite sheet_52
+  - first:
+      213: -4087999465511110835
+    second: Nine-frame alien walking sprite sheet_53
+  - first:
+      213: -284979679065926692
+    second: Nine-frame alien walking sprite sheet_54
+  - first:
+      213: 4392994525833182092
+    second: Nine-frame alien walking sprite sheet_55
+  - first:
+      213: -301898531210658912
+    second: Nine-frame alien walking sprite sheet_56
+  - first:
+      213: -6083978007402878696
+    second: Nine-frame alien walking sprite sheet_57
+  - first:
+      213: -5123341292015638348
+    second: Nine-frame alien walking sprite sheet_58
+  - first:
+      213: 6500603933747065909
+    second: Nine-frame alien walking sprite sheet_59
+  - first:
+      213: -2044281230566486703
+    second: Nine-frame alien walking sprite sheet_60
+  - first:
+      213: 657252855094015363
+    second: Nine-frame alien walking sprite sheet_61
+  - first:
+      213: 6114132265951530958
+    second: Nine-frame alien walking sprite sheet_62
+  - first:
+      213: 5511935527435250030
+    second: Nine-frame alien walking sprite sheet_63
+  - first:
+      213: 3351683878521515182
+    second: Nine-frame alien walking sprite sheet_64
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 30
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Alien Walk_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 842
+        width: 415
+        height: 421
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be09ca8c51faac141ba9dbe3c9c00132
+      internalID: 1246473659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alien Walk_1
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 842
+        width: 415
+        height: 421
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0f4b00584132dc449048e7f4b78d588
+      internalID: -679565449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alien Walk_2
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 842
+        width: 415
+        height: 421
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d96a59da269b1a74fba76b9d349ad425
+      internalID: -411231581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alien Walk_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 421
+        width: 415
+        height: 421
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f40a340234921b544ac960f8a15d411e
+      internalID: -2044358130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alien Walk_4
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 421
+        width: 415
+        height: 421
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed3994aa6c4af314fa51628fb2c97f87
+      internalID: 1175352520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alien Walk_5
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 421
+        width: 415
+        height: 421
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4c6fee4c984ae7438e60dcf7cd6b019
+      internalID: -333689046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alien Walk_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 415
+        height: 421
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a58532e3e7932549a06f3be55eabc23
+      internalID: 1007548777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alien Walk_7
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 0
+        width: 415
+        height: 421
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 86b024021e68b0449b786f3a973b8f92
+      internalID: 549077701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alien Walk_8
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 0
+        width: 415
+        height: 421
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d16d9e9f103a3d44597f61c4cac73c1b
+      internalID: 552628869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: b0a6c42a93899e04e87bc5f868f43e46
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":3.0,"y":3.0},"gridSpriteSize":{"x":415.0,"y":421.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Alien Walk_0: 1246473659
+      Alien Walk_1: -679565449
+      Alien Walk_2: -411231581
+      Alien Walk_3: -2044358130
+      Alien Walk_4: 1175352520
+      Alien Walk_5: -333689046
+      Alien Walk_6: 1007548777
+      Alien Walk_7: 549077701
+      Alien Walk_8: 552628869
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
